@@ -1,0 +1,6 @@
+{
+  "model_path": "models/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "threads": 0,
+  "batch_size": 24,
+  "device": "auto"
+}
