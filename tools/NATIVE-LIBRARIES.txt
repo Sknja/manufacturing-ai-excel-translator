@@ -1,0 +1,5 @@
+llama.cpp b12651, commit f5e6915c28f10330885fcb9243a93ae98d3115ab
+https://github.com/ggml-org/llama.cpp/releases/tag/b12651
+This package includes CPU and Vulkan backends and excludes the RPC backend.
+MSVCP140.dll is the same runtime binary included in the NumPy Windows wheel in this package.
+See Lib/site-packages/numpy-2.5.5.dist-info/licenses/LICENSE.txt for NumPy's distribution notices.
